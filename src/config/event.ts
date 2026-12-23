@@ -3,9 +3,9 @@
  * Used by every screen, the browser tab title and the battle.
  */
 export const event = {
-  name: 'Your Event Name',
-  date: 'Event Date', // free text, e.g. 'Friday, 18 December'. Use '' to hide the line.
-  venue: 'Event Venue', // use '' to hide the line
+  name: 'Christmas Party 2026',
+  date: 'One Night Only, December 2026', // free text, e.g. 'Friday, 18 December'. Use '' to hide the line.
+  venue: 'Live on the Main Stage', // use '' to hide the line
 };
 
 /** Six-digit hex only (#rrggbb). Lighter and darker shades are worked out from these in src/lib/theme.ts. */
